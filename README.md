@@ -12,5 +12,14 @@ Data extraction table used to extract study-level data from included studies in 
 
 ## Running the analysis
 
-1. Download the repository
-2. 
+1. Download this repository, and extract its ZIP file anywhere on your computer.
+2. Open the MPT-MPS_SR.Rproj in RStudio. This sets the MPT-MPS_SR project folder as the working directory so that file paths do not need to be set manually when running the code.
+3. If not already locally installed, the following R packages should be installed in the RStudio Console: "here", "meta", "readxl", "grid"
+4. Open the script in code/ and click Source to run the whole script.
+5. The script will create an output folder, and the created figure will appear in this folder.
+
+Tested with RStudio Version 2025.05.0+496 on macOS.
+
+## Licence
+
+This repository is available 
