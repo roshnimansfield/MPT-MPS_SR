@@ -8,7 +8,7 @@ Data extraction table used to extract study-level data from included studies in 
 - `data/Figure4A_MPT.xlsx`: Data required to create Figure 4A (top panel).
 - `data/Figure4B_MPS.xlsx`: Data required to create Figure 4B (bottom panel). 
 - `data/data_extraction_form.xlsx`: study-level extracted data, including author details, funding sources, study design, MPS and MPT protocol methods and results, and study-level findings/limitations.
-- `LICENSE`:
+- `LICENSE`: The MIT License. Other materials are distributed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 ## Running the analysis
 
@@ -20,6 +20,7 @@ Data extraction table used to extract study-level data from included studies in 
 
 Tested with RStudio Version 2025.05.0+496 on macOS.
 
-## Licence
+## License
 
-This repository is available 
+Code is licensed under the MIT License (see "LICENSE"); you may not use this file except in compliance with the License. 
+Other materials are distributed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
