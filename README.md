@@ -7,7 +7,7 @@ Data extraction table used to extract study-level data from included studies in 
 - `code/Figure4.R`: R code used to generate Figure 4, which shows the forest plots and meta-analysis results for studies reporting MPS and MPT in children/adolescents with painful conditions compared to healthy controls. The x-axis is flipped for the MPT forest plot so that for both the MPT and MPS plots, positive values represent increased punctate sensitivity in the group with the painful condition.
 - `data/Figure4A_MPT.xlsx`: Data required to create Figure 4A (top panel).
 - `data/Figure4B_MPS.xlsx`: Data required to create Figure 4B (bottom panel). 
-- `data/data_extraction_form.xlsx`: study-level extracted data, including author details, funding sources, study design, MPS and MPT protocol methods and results, and study-level findings/limitations.
+- `data/data_extraction_form.xlsx`: Study-level extracted data, including author details, funding sources, study design, MPS and MPT protocol methods and results, and study-level findings/limitations.
 - `LICENSE`: The MIT License. Other materials are distributed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 ## Running the analysis
