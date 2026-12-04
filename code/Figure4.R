@@ -80,8 +80,9 @@ plot_forest <- function(model, panel, label_e, label_c) {
 
 
 # Save both plots in one PDF
+if (!dir.exists("outputs")) dir.create("outputs")
 pdf(
-  "Figure4.pdf",
+  "outputs/Figure4.pdf",
   width = 170 / 25.4,
   height = 150 / 25.4,
   family = "Helvetica",
